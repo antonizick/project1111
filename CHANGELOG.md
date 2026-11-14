@@ -4,6 +4,9 @@ All notable changes are recorded here. Format: [Keep a Changelog](https://keepac
 
 ## [Unreleased]
 
+### Added
+- `docs/P11_PROTECTED-BY-DESIGN.md`: an evidence-backed account of the layered S5 protections (two-classifier guard, fail-closed, likeness tracking, video, uploads), where the code lives, how to verify it, and the stated limits (text-to-image stays unfiltered by A5).
+
 ## [1.0.2] - 2026-11-05 02:50 CST
 
 Updating from v1.0.0 or v1.0.1 with `p11 update` (or `./install.sh`) now rebuilds the Studio interface, so the 17a fixes and photo edit finally reach you after an update (17e, ADR-0043). Also in this release: Inpaint defaults to Only masked area off, Small/Medium gallery thumbnails and From gallery on every image input (17g), and the top-bar Reset button (17h). Reload the app window after updating.
