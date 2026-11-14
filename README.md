@@ -42,7 +42,7 @@ Image generation is unfiltered: P11 makes fictional imagery without a content fi
 - [Decisions (ADR log)](docs/P11_DECISIONS.md)
 - [Architecture](docs/P11_ARCHITECTURE.md)
 - [User guide](docs/P11_USER-GUIDE.md)
-- [Benchmarks and measured success criteria](docs/P11_BENCHMARKS.md) · [Threat model](docs/P11_THREAT-MODEL.md) · [Publication readiness](docs/P11_PUBLICATION-READINESS.md)
+- [Benchmarks and measured success criteria](docs/P11_BENCHMARKS.md) · [Threat model](docs/P11_THREAT-MODEL.md) · [Protected by design](docs/P11_PROTECTED-BY-DESIGN.md) · [Publication readiness](docs/P11_PUBLICATION-READINESS.md)
 - [Implementation plan](P11_IMPLEMENTATION_PLAN.md)
 - [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
